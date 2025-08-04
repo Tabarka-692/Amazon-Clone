@@ -1,0 +1,41 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+#navbar {
+    background-color: black;
+    color: aliceblue;
+    height: 60px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    margin-left: 200px;
+}
+#logo{
+    margin-left: 2px;
+    font-size: 25px;
+    color: orange;
+}
+input{
+    margin-left: 200px;
+}
+button{
+    background-color: orange;
+    color: white ;
+}
+footer{
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+}
+.contentbox{
+    height: 100px;
+    width: 100px;
+    margin: 2px solid black;
+    display: inline-block;}
+    #content{
+        height:500px;
+    }

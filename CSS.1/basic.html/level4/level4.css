@@ -1,0 +1,37 @@
+body{
+    text-align: center;
+}
+div{
+    height: 50px;
+    width: 150px;
+    display: inline-block;
+    border: 2px solid black;
+}
+#container{
+    width: 800px;
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    /*align-content: flex-start;*/
+}
+#box1{
+    background-color: aqua;
+}
+#box2{
+    background-color: blueviolet;
+    height: 100px;
+    width: 200px;
+    
+}
+#box3{
+    background-color: aquamarine;
+     flex-grow:2;
+}
+#box4{
+    background-color: orchid;
+}
+#box5{
+    background-color: red;
+}
